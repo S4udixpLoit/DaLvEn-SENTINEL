@@ -872,7 +872,7 @@ The analyst is responsible for ensuring that all investigation activities comply
 
 **Intelligence. Evidence. Analysis. Integrity.**
 
-Developed by **DaLvEn**
+Developed by **S4udixpLoit .**
 
 [GitHub Repository](https://github.com/DaLvEn-Al-Qahtani/DaLvEn-SENTINEL)
 
